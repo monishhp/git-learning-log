@@ -16,3 +16,4 @@ I'm learning Git and version control to track my work.
 - sam is very gorgeus 
 - Branches let you experiment without affecting the main project
 - You can merge branches back together when ready
+- Changes to new text
