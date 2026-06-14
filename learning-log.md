@@ -12,5 +12,7 @@ I'm learning Git and version control to track my work.
 ## What I learned Today
 - Git tracks changes to files over time
 - hello
--sam is gorgeos
+- sam is gorgeos
 - sam is very gorgeus 
+- Branches let you experiment without affecting the main project
+- You can merge branches back together when ready
