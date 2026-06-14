@@ -15,3 +15,5 @@ I'm learning Git and version control to track my work.
 - Branches let you experiment without affecting the main project
 - You can merge branches back together when ready 
 - Sam is the bestestestest hooman aliveee <3 
+- You can merge branches back together when ready
+- Changes to new text
