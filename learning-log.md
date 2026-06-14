@@ -10,4 +10,6 @@ I'm learning Git and version control to track my work.
 
 
 ## What I learned Today
-- Git tracks changes to files over time 
+- Git tracks changes to files over time
+- hello
+-sam is gorgeos
